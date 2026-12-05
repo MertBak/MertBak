@@ -2,6 +2,9 @@
 
 Focused on **Rust**, **Windows systems programming**, and ultra-lightweight native desktop utilities — building fast, minimal-footprint software without runtime bloat.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mert_Bak-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mert-bak-a258bb31b/)
+[![GitHub](https://img.shields.io/badge/GitHub-MertBak-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MertBak)
+
 ---
 
 ### Featured Project
