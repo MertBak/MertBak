@@ -14,7 +14,7 @@ Real-time battery monitor for wireless mice, headsets, controllers, and Bluetoot
 
 - **Footprint:** ~362 KB single `.exe` · ~1.8 MB private RAM · 0% idle CPU · 0% GPU (zero Electron/WebView)
 - **Protocols:** Direct Win32 HID (`Razer`, `ASUS ROG/TUF`, `SteelSeries`, `Corsair`, `HyperX`, `Logitech HID++`, `Sony DualSense/DS4`), Windows PnP `DEVPKEY_Bluetooth_Battery`, and BLE GATT (`0x180F`/`0x2A19`)
-- **Download:** [Latest Release (`v1.2.0`)](https://github.com/MertBak/battray/releases/latest)
+- **Download:** [Latest Release (`v1.2.1`)](https://github.com/MertBak/battray/releases/latest)
 
 <a href="https://github.com/MertBak/battray">
   <img src="https://raw.githubusercontent.com/MertBak/battray/main/docs/preview.png" alt="BatTray Preview" width="760" />
