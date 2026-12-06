@@ -12,9 +12,9 @@ Focused on **Rust**, **Windows systems programming**, and ultra-lightweight nati
 #### [<img src="https://raw.githubusercontent.com/MertBak/battray/main/docs/icon.png" width="22" align="absmiddle" /> BatTray](https://github.com/MertBak/battray) — Native Rust + Win32 Taskbar Battery Widget
 Real-time battery monitor for wireless mice, headsets, controllers, and Bluetooth devices docked directly inside the Windows 11/10 taskbar (`Shell_TrayWnd`).
 
-- **Footprint:** ~362 KB single `.exe` · ~1.8 MB private RAM · 0% idle CPU · 0% GPU (zero Electron/WebView)
-- **Protocols:** Direct Win32 HID (`Razer`, `ASUS ROG/TUF`, `SteelSeries`, `Corsair`, `HyperX`, `Logitech HID++`, `Sony DualSense/DS4`), Windows PnP `DEVPKEY_Bluetooth_Battery`, and BLE GATT (`0x180F`/`0x2A19`)
-- **Download:** [Latest Release (`v1.2.1`)](https://github.com/MertBak/battray/releases/latest)
+- **Footprint:** ~375 KB single `.exe` · ~1.8 MB private RAM · 0% idle CPU · 0% GPU (zero Electron/WebView)
+- **Protocols:** Direct Win32 HID (`Razer`, `ASUS ROG/TUF`, `Lamzu/Pulsar/VXE/ATK/Attack Shark (CompX)`, `SteelSeries`, `Corsair`, `HyperX`, `Logitech HID++`, `Sony DualSense/DS4`), Windows PnP `DEVPKEY_Bluetooth_Battery`, and BLE GATT (`0x180F`/`0x2A19`)
+- **Download:** [Latest Release (`v1.3.0`)](https://github.com/MertBak/battray/releases/latest)
 
 <a href="https://github.com/MertBak/battray">
   <img src="https://raw.githubusercontent.com/MertBak/battray/main/docs/preview.png" alt="BatTray Preview" width="760" />
